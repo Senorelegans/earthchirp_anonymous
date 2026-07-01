@@ -1,0 +1,13 @@
+# EarthChirp — Python dependencies (CPU works; GPU only speeds library embedding)
+perch-hoplite
+tensorflow==2.21.0      # tensorflow[and-cuda]==2.21.0 for GPU library embedding
+soundfile
+librosa
+scikit-learn
+pandas>=2.2.2
+numpy
+scipy
+matplotlib
+requests
+joblib
+pyarrow

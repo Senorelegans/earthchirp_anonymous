@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+# data & derived artifacts (not redistributed; regenerate via scripts)
+*.npy
+*.parquet
+*.wav
+*.flac
+*.mp3
+*.joblib
+*.zip
+*.tar.gz
+data/
